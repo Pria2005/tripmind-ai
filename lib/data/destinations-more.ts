@@ -1,0 +1,358 @@
+/**
+ * Nine more curated destinations (Shimla, Udaipur, Kashmir Valley, Varanasi, Rishikesh, Darjeeling,
+ * Ooty, Hampi, Guwahati). Same rules as destinations.ts: coordinates approximate, costs are
+ * indicative INR per person and are NEVER presented as verified.
+ */
+import { build, type DestinationProfile } from "./destination-kit";
+
+/* ───────────────────────────── SHIMLA ───────────────────────────── */
+const shimla: DestinationProfile = {
+  slug: "shimla",
+  name: "Shimla",
+  region: "Himachal Pradesh",
+  country: "India",
+  latitude: 31.1048,
+  longitude: 77.1734,
+  aliases: ["shimla", "simla", "kufri", "mashobra", "naldehra", "shimla himachal"],
+  priceMultiplier: 1.05,
+  tagline: "Colonial ridge walks, deodar forests and toy-train nostalgia",
+  bestTimeNote:
+    "March–June is pleasant; December–February is cold with snow (roads can close). July–September is monsoon with landslide risk on approach roads.",
+  places: build("shimla", [
+    ["ridge", "The Ridge & Mall Road stroll", "culture", 31.1043, 77.1722, "culture photography shopping", 90, 100, "e", "Shimla's open promenade with Himalayan views, colonial-era buildings and shops along the Mall.", "Mall Road is pedestrian-only; evenings are the liveliest."],
+    ["christ-church", "Christ Church", "history", 31.1042, 77.1733, "history culture photography", 30, 0, "m", "A neo-Gothic church on the Ridge, one of the oldest in North India."],
+    ["jakhoo", "Jakhoo Hill & Hanuman Temple", "culture", 31.101, 77.184, "culture spirituality nature adventure", 120, 150, "m", "The town's highest point with a hilltop temple and a ropeway; watch your belongings around the monkeys.", "Go early — mornings are quiet and the views are clear."],
+    ["kali-bari", "Kali Bari Temple", "culture", 31.1046, 77.1778, "culture spirituality peaceful", 30, 0, "a", "A calm temple near the Ridge dedicated to Shyamala Devi."],
+    ["viceregal-lodge", "Viceregal Lodge (Rashtrapati Niwas)", "history", 31.1013, 77.1428, "history culture photography", 90, 50, "m", "A grand Scottish-baronial style estate with lawns and a museum of the colonial era.", "Entry is ticketed with guided tours at set times — check the schedule."],
+    ["state-museum", "Himachal State Museum", "culture", 31.1007, 77.1586, "culture history", 75, 20, "a", "Pahari miniature paintings, local crafts and archaeological finds."],
+    ["toy-train", "Kalka–Shimla toy train ride (short stretch)", "culture", 31.1031, 77.1186, "culture history photography", 120, 400, "m", "A heritage mountain railway; a short ride from Shimla station is a lovely slow experience.", "Booking needed in peak season; timings change."],
+    ["summer-hill", "Summer Hill & forest walk", "nature", 31.0944, 77.1392, "nature peaceful photography", 90, 0, "m", "A quiet residential hill with deodar woods — good for an unhurried morning walk."],
+    ["chadwick-falls", "Chadwick Falls trail", "nature", 31.0971, 77.1348, "nature waterfalls peaceful", 120, 0, "m", "A short forest trail to a seasonal waterfall — best after the monsoon.", "The flow is minimal in dry months."],
+    ["annandale", "Annandale ground & army heritage museum", "history", 31.099, 77.1894, "history nature peaceful", 75, 50, "a", "A flat meadow valley with an army heritage museum; good for a picnic-style break."],
+    ["tara-devi", "Tara Devi Temple hill", "culture", 31.0519, 77.1111, "culture spirituality nature peaceful", 120, 100, "m", "A hilltop temple surrounded by forest, with a calm walk up from the road.", undefined, true],
+    ["kufri", "Kufri — viewpoints & pony rides", "adventure", 31.0975, 77.2678, "adventure nature photography", 180, 700, "m", "A touristy but scenic stop with Himalayan viewpoints, a small zoo and pony or yak rides.", "Crowded at weekends; seasonal snow play depends on the year.", true],
+    ["naldehra", "Naldehra meadows & golf course", "nature", 31.0036, 77.1603, "nature peaceful photography", 150, 150, "a", "A green plateau of deodar trees and a historic golf course.", undefined, true],
+    ["mashobra", "Mashobra apple orchards & woods", "nature", 31.0825, 77.2178, "nature peaceful photography", 150, 100, "m", "A quiet village past Shimla with orchards and forest walks — far calmer than the town centre.", undefined, true],
+    ["coffee-house", "Indian Coffee House on Mall Road", "cafe", 31.1039, 77.1707, "cafes food culture", 60, 250, "a", "A long-running Shimla institution for filter coffee, cutlets and people-watching."],
+    ["himachali-meal", "Himachali lunch — siddu, dham, madra", "food", 31.1038, 77.171, "food culture", 75, 450, "a", "Regional dishes at a local restaurant; vegetarian options are plentiful.", "Ask for siddu with ghee and a local dal."],
+    ["lakkar-bazaar", "Lakkar Bazaar & woodwork shopping", "shopping", 31.1047, 77.1753, "shopping culture", 60, 500, "a", "Wooden souvenirs, shawls and local crafts on the slope below the Ridge."],
+    ["evening-cafe", "Café evening on Mall Road", "cafe", 31.104, 77.1715, "cafes food nightlife", 75, 400, "e", "Wind down with coffee or a light dinner at a Mall Road café."],
+  ]),
+  stays: [
+    { id: "stay-shimla-1", name: "Guesthouses near the Lakkar Bazaar", area: "Lakkar Bazaar", tier: "budget", latitude: 31.105, longitude: 77.1759, note: "Walkable to the Ridge; expect steep lanes and simple rooms." },
+    { id: "stay-shimla-2", name: "Hotels around the Mall Road", area: "Mall Road", tier: "comfort", latitude: 31.1035, longitude: 77.1715, note: "Central base; vehicles are not allowed on the Mall, so porters help with bags." },
+    { id: "stay-shimla-3", name: "Heritage cottages in Chail/Mashobra side", area: "Mashobra", tier: "boutique", latitude: 31.0825, longitude: 77.2178, note: "Quiet orchard and forest setting, about 30 minutes from town." },
+  ],
+};
+
+/* ───────────────────────────── UDAIPUR ───────────────────────────── */
+const udaipur: DestinationProfile = {
+  slug: "udaipur",
+  name: "Udaipur",
+  region: "Rajasthan",
+  country: "India",
+  latitude: 24.5854,
+  longitude: 73.7125,
+  aliases: ["udaipur", "city of lakes", "kumbhalgarh", "ranakpur", "haldighati", "udaipur rajasthan"],
+  priceMultiplier: 1.1,
+  tagline: "Lakeside palaces, havelis and golden-hour ghats",
+  bestTimeNote:
+    "October–March is pleasant and the busiest season. April–June is very hot; July–September is monsoon, when the lakes fill and the hills turn green (and prices drop).",
+  places: build("udaipur", [
+    ["city-palace", "City Palace complex", "history", 24.5764, 73.6835, "history culture photography", 120, 300, "m", "A sprawling palace complex above Lake Pichola with museums, courtyards and balconies.", "Go at opening time to beat the tour groups; photography fees may apply."],
+    ["pichola-boat", "Lake Pichola boat ride at sunset", "leisure", 24.5714, 73.6788, "photography peaceful culture", 75, 500, "e", "A boat ride past the City Palace and Jag Mandir, ideal in late-afternoon light.", "Boat timings and access vary by water level."],
+    ["jagdish-temple", "Jagdish Temple", "culture", 24.5801, 73.6837, "culture spirituality history", 45, 0, "m", "A busy 17th-century Indo-Aryan temple at the foot of the City Palace steps."],
+    ["bagore-haveli", "Bagore ki Haveli & evening folk show", "culture", 24.5791, 73.6812, "culture history photography", 90, 150, "e", "An 18th-century haveli museum on Gangaur Ghat, with a nightly folk dance performance.", "Buy show tickets earlier in the day."],
+    ["gangaur-ghat", "Gangaur & Amrai Ghat walk", "leisure", 24.5733, 73.6795, "photography peaceful culture", 75, 0, "e", "Stone ghats along the lake with cafés, boats and old lanes behind them."],
+    ["saheliyon", "Saheliyon-ki-Bari gardens", "nature", 24.5973, 73.6903, "nature peaceful photography", 60, 50, "m", "A tidy 18th-century garden of fountains and lotus pools.", "Mornings are calmest."],
+    ["fateh-sagar", "Fateh Sagar Lake promenade", "viewpoint", 24.6025, 73.6791, "nature photography peaceful", 90, 50, "e", "A big lake ringed by hills — a relaxed sunset spot with snacks along the shore."],
+    ["monsoon-palace", "Sajjangarh (Monsoon Palace)", "viewpoint", 24.5987, 73.631, "history photography nature", 120, 250, "e", "A hilltop palace with wide views over the city and lakes — go for sunset.", "Entry timings and vehicle rules apply; check ahead.", false],
+    ["shilpgram", "Shilpgram crafts village", "culture", 24.6003, 73.6554, "culture shopping photography", 120, 100, "a", "A rural arts and crafts village showcasing western India's folk traditions."],
+    ["vintage-cars", "Vintage Car Museum", "culture", 24.5636, 73.6894, "culture history", 60, 400, "a", "A quirky collection of royal vintage cars on a palace estate."],
+    ["hathi-pol", "Hathi Pol & old-city bazaar walk", "shopping", 24.5817, 73.6841, "shopping culture photography", 90, 600, "a", "Miniature paintings, textiles, silver and leatherwork in narrow lanes."],
+    ["ahar", "Ahar Cenotaphs", "history", 24.5974, 73.7231, "history photography peaceful", 60, 50, "m", "Marble cenotaphs of the Mewar rulers — quiet and uncrowded.", undefined, false],
+    ["eklingji", "Eklingji & Nagda temples", "culture", 24.685, 73.7115, "culture spirituality history", 120, 50, "m", "A temple complex dedicated to Shiva with the older Sas-Bahu temples at Nagda nearby.", undefined, true],
+    ["haldighati", "Haldighati battlefield & museum", "history", 24.8914, 73.6853, "history culture", 150, 100, "m", "The site of the 1576 battle, with a small museum and rose-petal products.", undefined, true],
+    ["kumbhalgarh", "Kumbhalgarh Fort", "history", 25.1486, 73.5871, "history photography nature adventure", 240, 300, "m", "A huge hill fort with one of India's longest walls — a full-day trip.", "Long drive each way; start early.", true],
+    ["ranakpur", "Ranakpur Jain temple", "culture", 25.1186, 73.4733, "culture spirituality history photography", 120, 100, "a", "A finely carved marble Jain temple in a forested valley.", "Visiting hours for non-worshippers are limited — check before you go.", true],
+    ["mewari-thali", "Mewari thali — dal baati churma & gatte", "food", 24.5775, 73.682, "food culture", 75, 500, "a", "Rajasthani cooking at a well-reviewed local restaurant; vegetarian-friendly."],
+    ["lake-dinner", "Rooftop lake-view dinner", "food", 24.5748, 73.6809, "food photography nightlife", 90, 900, "e", "A rooftop table with the City Palace lit up across the water."],
+    ["old-city-cafe", "Café break in the old city", "cafe", 24.5788, 73.6828, "cafes peaceful culture", 50, 300, "a", "A courtyard or rooftop café for chai, lassi and a rest."],
+  ]),
+  stays: [
+    { id: "stay-udaipur-1", name: "Guesthouses around Lal Ghat", area: "Lal Ghat / Gangaur Ghat", tier: "budget", latitude: 24.5766, longitude: 73.6798, note: "Walkable to the palace and ghats; many have lake-view rooftops." },
+    { id: "stay-udaipur-2", name: "Hotels near Chand Pole", area: "Chand Pole", tier: "comfort", latitude: 24.5763, longitude: 73.6877, note: "Quieter old-city base a short walk from the lakefront." },
+    { id: "stay-udaipur-3", name: "Haveli and lakeside boutique stays", area: "Lake Pichola shore", tier: "boutique", latitude: 24.5742, longitude: 73.6808, note: "Heritage rooms with lake views, often with rooftop dining." },
+  ],
+};
+
+/* ───────────────────────────── KASHMIR VALLEY ───────────────────────────── */
+const kashmir: DestinationProfile = {
+  slug: "kashmir",
+  name: "Kashmir Valley (Srinagar)",
+  region: "Jammu & Kashmir",
+  country: "India",
+  latitude: 34.0837,
+  longitude: 74.7973,
+  aliases: ["kashmir", "srinagar", "kashmir valley", "dal lake", "gulmarg", "pahalgam", "sonamarg", "jammu and kashmir", "jammu kashmir", "j and k"],
+  priceMultiplier: 1.1,
+  tagline: "Shikara mornings, Mughal gardens and snow-framed valleys",
+  bestTimeNote:
+    "April–October is best for gardens and valleys (tulips bloom in spring, usually March–April). December–February is cold and snowy — great for Gulmarg, but roads can close. Check current travel advisories before you go.",
+  places: build("kashmir", [
+    ["dal-shikara", "Dal Lake shikara ride", "leisure", 34.105, 74.845, "photography peaceful culture", 90, 600, "m", "A sunrise or late-afternoon shikara ride past floating gardens and houseboats.", "Agree the price and duration before boarding."],
+    ["floating-market", "Dal Lake floating vegetable market (dawn)", "culture", 34.1, 74.84, "culture photography", 90, 600, "m", "A very early boat to see vendors trading vegetables and flowers on the water.", "Needs a pre-dawn start; arrange the night before."],
+    ["nishat", "Nishat Bagh Mughal Garden", "nature", 34.1128, 74.8693, "nature history photography peaceful", 75, 50, "m", "A terraced 17th-century garden with chinar trees and views of Dal Lake."],
+    ["shalimar", "Shalimar Bagh", "nature", 34.143, 74.875, "nature history photography peaceful", 75, 50, "a", "A grand Mughal garden with fountains and terraces."],
+    ["chashme-shahi", "Chashme Shahi spring garden", "nature", 34.0963, 74.87, "nature peaceful photography", 45, 20, "a", "A small terraced garden around a natural spring — quick and quiet."],
+    ["tulip-garden", "Indira Gandhi Memorial Tulip Garden (spring only)", "nature", 34.0925, 74.869, "nature photography peaceful", 90, 75, "m", "Asia's largest tulip garden — open only during the spring bloom.", "Check opening dates; closed outside the season."],
+    ["pari-mahal", "Pari Mahal terraces", "history", 34.0762, 74.861, "history photography nature peaceful", 60, 0, "e", "A ruined terraced garden above the lake with fine city views."],
+    ["shankaracharya", "Shankaracharya Temple hill", "culture", 34.078, 74.84, "culture spirituality photography", 90, 0, "m", "A hilltop temple with panoramic views of Srinagar and Dal Lake.", "Security checks apply; bring ID and avoid carrying bulky items."],
+    ["hazratbal", "Hazratbal Shrine", "culture", 34.128, 74.842, "culture spirituality photography", 45, 0, "a", "A white-marble shrine on the lake's western shore.", "Dress modestly."],
+    ["jamia-masjid", "Jama Masjid & old city walk", "culture", 34.0996, 74.813, "culture history photography", 75, 0, "a", "A wood-pillared mosque in Nowhatta, with the old city's lanes around it.", "Non-Muslim visitors are welcome outside prayer times; dress modestly."],
+    ["lal-chowk", "Lal Chowk & Polo View shopping", "shopping", 34.0725, 74.81, "shopping culture food", 90, 1500, "a", "Papier-mâché, shawls, saffron, walnut wood and dry fruits — compare prices before buying.", "Insist on certified Pashmina and Kashmiri carpets."],
+    ["gulmarg", "Gulmarg gondola & meadows", "adventure", 34.0484, 74.3805, "adventure nature photography", 360, 1800, "m", "A ski resort town with a high gondola, meadows and (in winter) snow sports.", "Gondola tickets and weather matter; start early for the day trip.", true],
+    ["pahalgam", "Pahalgam — Lidder river & Betaab Valley", "nature", 34.0161, 75.315, "nature adventure photography peaceful", 420, 1500, "m", "A riverside valley with pine forests and pony trails; usually a long day trip or an overnight.", "Check road and weather updates for the day.", true],
+    ["sonamarg", "Sonamarg — Thajiwas glacier", "nature", 34.3, 75.293, "nature adventure photography", 480, 1800, "m", "A high-altitude meadow valley, best in summer for the glacier walk.", "Roads can close in winter; long day trip.", true],
+    ["avantipora", "Avantipora ruins", "history", 33.919, 75.021, "history photography peaceful", 90, 20, "a", "Ruined 9th-century temples on the route to Pahalgam — a good stop on the way.", undefined, true],
+    ["houseboat-dinner", "Houseboat Wazwan-style dinner", "food", 34.1, 74.84, "food culture photography", 90, 900, "e", "A Kashmiri dinner afloat — rogan josh, yakhni and other regional dishes; vegetarian options exist.", "Book through your stay and confirm vegetarian items."],
+    ["kahwa-bakery", "Kahwa & Kashmiri bakery break", "cafe", 34.073, 74.811, "cafes food culture", 45, 200, "a", "Saffron-almond kahwa tea with girda or bakery bread near Lal Chowk."],
+    ["boulevard-walk", "Boulevard Road walk at dusk", "leisure", 34.0905, 74.841, "photography peaceful culture", 75, 0, "e", "A lakeside promenade that's a favourite for the evening walk."],
+  ]),
+  stays: [
+    { id: "stay-kashmir-1", name: "Guesthouses near Dalgate", area: "Dalgate", tier: "budget", latitude: 34.0847, longitude: 74.8231, note: "Simple rooms near the lake and market." },
+    { id: "stay-kashmir-2", name: "Hotels on Boulevard Road", area: "Boulevard Road", tier: "comfort", latitude: 34.0932, longitude: 74.8423, note: "Walkable lakefront with many dining options." },
+    { id: "stay-kashmir-3", name: "Dal Lake houseboats", area: "Dal Lake", tier: "boutique", latitude: 34.1, longitude: 74.84, note: "A signature Kashmir stay — carved cedar interiors and shikara access." },
+  ],
+};
+
+/* ───────────────────────────── VARANASI ───────────────────────────── */
+const varanasi: DestinationProfile = {
+  slug: "varanasi",
+  name: "Varanasi",
+  region: "Uttar Pradesh",
+  country: "India",
+  latitude: 25.3176,
+  longitude: 82.9739,
+  aliases: ["varanasi", "banaras", "benares", "kashi", "sarnath", "varanasi up"],
+  priceMultiplier: 0.95,
+  tagline: "Ghats at dawn, evening aarti and the oldest lanes in India",
+  bestTimeNote:
+    "October–March is pleasant. April–June is very hot; July–September brings monsoon floods, when some ghats close and boating pauses.",
+  places: build("varanasi", [
+    ["sunrise-boat", "Sunrise boat ride along the ghats", "leisure", 25.3, 83.0, "photography peaceful culture spirituality", 90, 400, "m", "A dawn row along the river past ghats, temples and morning rituals.", "Agree on price and route before boarding."],
+    ["dashashwamedh", "Dashashwamedh Ghat & Ganga Aarti", "culture", 25.307, 83.0104, "culture spirituality photography", 90, 0, "e", "The famous nightly aarti ceremony with lamps, bells and chanting.", "Arrive 45 minutes early for a good spot; pickpockets operate in crowds."],
+    ["kashi-vishwanath", "Kashi Vishwanath Temple & corridor", "culture", 25.3109, 83.0107, "culture spirituality history", 120, 0, "m", "One of the most important Shiva temples, reached through a redeveloped corridor from the river.", "Phones and bags may not be allowed inside; check security rules and queue early."],
+    ["assi-ghat", "Assi Ghat morning", "culture", 25.2884, 83.0059, "culture spirituality peaceful photography cafes", 90, 0, "m", "The southern ghat with morning yoga, music and a calmer atmosphere."],
+    ["gali-walk", "Old-city lane walk (Vishwanath Gali & Kachori Gali)", "culture", 25.3099, 83.0095, "culture food photography shopping", 120, 200, "a", "Narrow lanes full of shops, shrines and street food — go with a local guide if possible."],
+    ["sarnath", "Sarnath — Dhamek Stupa & museum", "history", 25.3811, 83.0227, "history culture spirituality peaceful", 150, 100, "m", "Where the Buddha gave his first sermon; ruins, a large stupa and a small museum.", "Closed on Fridays at the museum (check).", false],
+    ["bhu", "Banaras Hindu University & Bharat Kala Bhavan", "culture", 25.2677, 82.9913, "culture history peaceful", 120, 50, "a", "A leafy campus with an art and archaeology museum.", "Check museum days and timings."],
+    ["new-vishwanath", "New Vishwanath Temple (BHU)", "culture", 25.2662, 82.9891, "culture spirituality peaceful photography", 45, 0, "a", "A calm marble temple on the university campus."],
+    ["ramnagar", "Ramnagar Fort & museum", "history", 25.2686, 83.0236, "history culture photography", 90, 100, "a", "An 18th-century riverside fort across the Ganga with a vintage collection."],
+    ["sankat-mochan", "Sankat Mochan Hanuman Temple", "culture", 25.2777, 82.9985, "culture spirituality photography", 45, 0, "m", "A well-loved temple south of the old city.", "Phones and cameras are usually not allowed inside."],
+    ["durga-temple", "Durga Temple (Monkey Temple)", "culture", 25.2916, 82.9998, "culture spirituality photography", 45, 0, "m", "A red 18th-century temple beside a water tank.", "Watch your belongings around the monkeys."],
+    ["silk-shopping", "Banarasi silk & brocade shopping", "shopping", 25.3105, 83.0085, "shopping culture", 90, 2500, "a", "Silk sarees, scarves and brocades near Godowlia and in the old city.", "Ask for silk-mark certified pieces and compare shops."],
+    ["kachori-breakfast", "Kachori-sabzi & jalebi breakfast", "food", 25.3106, 83.0102, "food culture", 45, 150, "m", "Hot kachori with potato curry and jalebi in the old city — a classic Varanasi morning."],
+    ["tamatar-chaat", "Tamatar chaat & street-food crawl", "food", 25.3092, 83.0095, "food culture", 75, 250, "e", "Tomato chaat, baati-chokha and other Varanasi street food.", "Choose busy stalls with fresh turnover."],
+    ["lassi-cafe", "Blue-lassi style lassi & rooftop café break", "cafe", 25.3055, 83.0105, "cafes food culture", 45, 200, "a", "Thick clay-cup lassi and chai near the ghats."],
+    ["ganga-dusk", "Quiet ghat sit-down at dusk", "leisure", 25.2995, 83.0045, "peaceful photography culture", 60, 0, "e", "A slow sunset on the steps away from the main aarti crowds."],
+  ]),
+  stays: [
+    { id: "stay-varanasi-1", name: "Guesthouses near Assi Ghat", area: "Assi Ghat", tier: "budget", latitude: 25.2884, longitude: 83.0059, note: "Quieter, cafes nearby and walkable ghats." },
+    { id: "stay-varanasi-2", name: "Hotels near Dashashwamedh / Godowlia", area: "Godowlia", tier: "comfort", latitude: 25.3099, longitude: 83.0099, note: "Close to the aarti and old lanes; expect narrow roads and walking." },
+    { id: "stay-varanasi-3", name: "Heritage riverside havelis", area: "Ghats", tier: "boutique", latitude: 25.3013, longitude: 83.0102, note: "River-facing rooms and rooftop views; some are up steep stairs." },
+  ],
+};
+
+/* ───────────────────────────── RISHIKESH ───────────────────────────── */
+const rishikesh: DestinationProfile = {
+  slug: "rishikesh",
+  name: "Rishikesh",
+  region: "Uttarakhand",
+  country: "India",
+  latitude: 30.0869,
+  longitude: 78.2676,
+  aliases: ["rishikesh", "haridwar", "laxman jhula", "rishikesh uttarakhand", "yoga capital"],
+  priceMultiplier: 0.9,
+  tagline: "River rafting, yoga ashrams and Himalayan foothill calm",
+  bestTimeNote:
+    "September–November and February–April are best. May–June is hot (but good for rafting); July–August is monsoon with rafting paused and landslide risk.",
+  places: build("rishikesh", [
+    ["laxman-jhula", "Laxman Jhula & riverside cafés", "leisure", 30.1264, 78.329, "cafes culture photography peaceful", 90, 250, "e", "An iconic suspension footbridge with cafés and shops on both banks."],
+    ["ram-jhula", "Ram Jhula & Parmarth Niketan", "culture", 30.1182, 78.3148, "culture spirituality photography", 75, 0, "e", "A longer footbridge leading to Parmarth Niketan, famous for its riverside evening aarti."],
+    ["triveni-aarti", "Triveni Ghat Ganga Aarti", "culture", 30.1019, 78.3042, "culture spirituality photography", 75, 0, "e", "An evening lamp ceremony on the Ganga with bells and chants."],
+    ["beatles-ashram", "Beatles Ashram (Chaurasi Kutia)", "history", 30.104, 78.326, "history culture photography peaceful", 90, 150, "m", "A ruined ashram in the forest where The Beatles stayed in 1968, now covered in murals.", "Entry fees and timings change; go early."],
+    ["rafting", "White-water rafting (Shivpuri to Rishikesh)", "adventure", 30.13, 78.44, "adventure nature", 240, 1500, "m", "A 16 km Class II–III run through rapids with a licensed operator.", "Only with licensed operators; rafting is paused in monsoon.", true],
+    ["neer-garh", "Neer Garh waterfall trail", "nature", 30.125, 78.334, "nature waterfalls peaceful adventure", 150, 50, "m", "A short forest walk to terraced pools and waterfalls.", "Steps are slippery in rain."],
+    ["kunjapuri", "Kunjapuri Devi Temple sunrise", "viewpoint", 30.185, 78.3, "photography spirituality nature", 180, 300, "m", "A hilltop temple with sunrise views of the Himalayan peaks.", "Needs a very early start; road conditions vary.", true],
+    ["neelkanth", "Neelkanth Mahadev Temple", "culture", 30.099, 78.356, "culture spirituality nature", 180, 250, "m", "A hilltop Shiva temple surrounded by forest, reached by a winding road.", "Pilgrim crowds are heavy during Shravan.", true],
+    ["yoga-class", "Drop-in yoga or meditation class", "wellness", 30.1215, 78.3165, "wellness peaceful spirituality", 90, 400, "m", "A morning class at a reputed ashram or studio near the river."],
+    ["ayurveda", "Ayurvedic massage & spa", "wellness", 30.122, 78.318, "wellness peaceful", 90, 1500, "e", "A therapeutic massage at a local Ayurvedic centre."],
+    ["sound-bath", "Sound healing & evening satsang", "wellness", 30.121, 78.317, "wellness peaceful spirituality", 75, 400, "e", "An evening of chanting, gentle music or guided meditation."],
+    ["haridwar", "Haridwar day trip — Har ki Pauri aarti", "culture", 29.9457, 78.1642, "culture spirituality photography", 300, 400, "e", "A bigger pilgrimage town about an hour away with a grand evening aarti.", "Large crowds — keep valuables safe.", true],
+    ["rajaji-safari", "Rajaji National Park jeep safari", "nature", 29.94, 78.24, "nature adventure photography peaceful", 240, 1800, "m", "A forest drive for chances to spot deer, elephants and birds.", "Wildlife sightings are never guaranteed; book through official channels.", true],
+    ["shivpuri-camp", "Riverside camp bonfire evening", "leisure", 30.13, 78.44, "peaceful nature food", 150, 1500, "e", "A sandy-beach camp night with a bonfire (or a day-use visit).", undefined, true],
+    ["ganga-breakfast", "Healthy café breakfast by the river", "cafe", 30.1255, 78.3295, "cafes food peaceful", 60, 350, "m", "Fresh fruit, smoothies and wholesome Indian breakfasts."],
+    ["chotiwala", "Local thali lunch", "food", 30.1175, 78.3155, "food culture", 60, 300, "a", "A simple vegetarian thali — alcohol and non-veg are mostly unavailable in the pilgrim area.", "Rishikesh's central ashram belt is vegetarian-only."],
+  ]),
+  stays: [
+    { id: "stay-rishikesh-1", name: "Hostels & ashram guesthouses at Tapovan", area: "Tapovan", tier: "budget", latitude: 30.1286, longitude: 78.3285, note: "Backpacker lanes with yoga studios and cafés." },
+    { id: "stay-rishikesh-2", name: "Riverside hotels near Ram Jhula", area: "Ram Jhula", tier: "comfort", latitude: 30.119, longitude: 78.3155, note: "Easy walks to the ghats and Parmarth Niketan." },
+    { id: "stay-rishikesh-3", name: "Wellness retreats on the hillside", area: "Hillside / Shivpuri", tier: "boutique", latitude: 30.1342, longitude: 78.4333, note: "Quiet river or forest settings with yoga programmes." },
+  ],
+};
+
+/* ───────────────────────────── DARJEELING ───────────────────────────── */
+const darjeeling: DestinationProfile = {
+  slug: "darjeeling",
+  name: "Darjeeling",
+  region: "West Bengal",
+  country: "India",
+  latitude: 27.036,
+  longitude: 88.2627,
+  aliases: ["darjeeling", "kalimpong", "tiger hill", "darjeeling west bengal", "queen of the hills"],
+  priceMultiplier: 1.0,
+  tagline: "Tea gardens, toy trains and Kanchenjunga at sunrise",
+  bestTimeNote:
+    "March–May and October–early December have the clearest Himalayan views. June–September is monsoon with heavy rain, mist and landslides; December–February is cold.",
+  places: build("darjeeling", [
+    ["tiger-hill", "Tiger Hill sunrise over Kanchenjunga", "viewpoint", 26.9939, 88.278, "photography nature peaceful", 150, 300, "m", "The classic pre-dawn trip to watch sunrise over the Himalaya.", "Leave around 3:30–4 am; views depend on clear skies.", true],
+    ["batasia", "Batasia Loop & war memorial", "viewpoint", 27.0205, 88.2518, "photography history culture nature", 75, 50, "m", "A spiral track of the toy train with a garden and a view of Kanchenjunga."],
+    ["toy-train", "Darjeeling Himalayan Railway toy train ride", "culture", 27.042, 88.264, "culture history photography", 120, 1500, "m", "A heritage steam or diesel joy-ride to Ghum — a UNESCO-listed railway.", "Book in advance in peak season; timings change."],
+    ["happy-valley", "Happy Valley Tea Estate", "nature", 27.0467, 88.259, "nature peaceful photography food", 90, 100, "m", "A working tea estate close to town with a factory tour and tasting.", "Factory tours run only on working days."],
+    ["zoo-hmi", "Himalayan Mountaineering Institute & zoo", "culture", 27.0525, 88.2527, "culture nature history", 120, 150, "a", "A mountaineering museum next to a high-altitude zoo (snow leopards and red pandas)."],
+    ["peace-pagoda", "Japanese Peace Pagoda", "culture", 27.0172, 88.2554, "culture spirituality peaceful photography", 60, 0, "a", "A calm white pagoda on a forested hill."],
+    ["ghum-monastery", "Ghum (Yiga Choeling) Monastery", "culture", 27.0113, 88.252, "culture spirituality peaceful photography", 60, 0, "a", "A Tibetan Buddhist monastery with a large Maitreya Buddha statue."],
+    ["observatory-hill", "Observatory Hill & Mahakal Temple", "culture", 27.0425, 88.265, "culture spirituality nature peaceful", 75, 0, "m", "A hilltop shrine shared by Hindus and Buddhists, with wind-whipped prayer flags.", "Watch for monkeys."],
+    ["mall-chowk", "Chowrasta (the Mall) stroll", "leisure", 27.0422, 88.2634, "culture shopping photography cafes", 90, 200, "e", "The town's main square with views, tea shops and souvenir stalls."],
+    ["tibetan-centre", "Tibetan Refugee Self-Help Centre", "culture", 27.027, 88.249, "culture shopping history", 90, 200, "a", "Carpets, woodwork and handicrafts made by the community."],
+    ["tea-tasting", "Darjeeling first-flush tea tasting", "food", 27.041, 88.263, "food cafes culture peaceful", 60, 400, "a", "A guided tasting of different flushes at a reputed tea shop."],
+    ["rock-garden", "Rock Garden & Ganga Maya Park", "nature", 26.9961, 88.253, "nature photography waterfalls peaceful", 120, 100, "a", "Terraced paths around a waterfall — about 10 km from town.", undefined, true],
+    ["glenary", "Colonial-era café & bakery", "cafe", 27.042, 88.264, "cafes food culture", 60, 450, "a", "A long-standing café for baked goods, tea and breakfast near the Mall."],
+    ["momo-lunch", "Momos and thukpa lunch", "food", 27.041, 88.265, "food culture", 60, 300, "a", "Steaming momos, thukpa and local Tibetan-Nepali dishes."],
+    ["kalimpong", "Kalimpong day trip", "culture", 27.0594, 88.4695, "culture nature peaceful photography", 420, 1800, "m", "A quieter hill town with orchid nurseries, monasteries and old Raj-era houses.", "A long day with road travel each way.", true],
+    ["sunset-walk", "Sunset walk on Lebong Road", "nature", 27.0455, 88.2735, "nature peaceful photography", 75, 0, "e", "A quiet downhill lane with tea views."],
+  ]),
+  stays: [
+    { id: "stay-darjeeling-1", name: "Homestays around Chowrasta", area: "Chowrasta", tier: "budget", latitude: 27.0415, longitude: 88.2635, note: "Walkable to the Mall; steep lanes, simple rooms." },
+    { id: "stay-darjeeling-2", name: "Hotels on the Mall Road side", area: "Mall Road", tier: "comfort", latitude: 27.0423, longitude: 88.2628, note: "Central with valley views." },
+    { id: "stay-darjeeling-3", name: "Tea-estate heritage bungalows", area: "Tea estates", tier: "boutique", latitude: 27.0467, longitude: 88.259, note: "A slower stay among tea gardens, some with home-cooked meals." },
+  ],
+};
+
+/* ───────────────────────────── OOTY ───────────────────────────── */
+const ooty: DestinationProfile = {
+  slug: "ooty",
+  name: "Ooty",
+  region: "Tamil Nadu",
+  country: "India",
+  latitude: 11.4102,
+  longitude: 76.695,
+  aliases: ["ooty", "udhagamandalam", "nilgiris", "coonoor", "ooty tamil nadu", "ootacamund"],
+  priceMultiplier: 1.0,
+  tagline: "Tea slopes, toy-train valleys and blue Nilgiri hills",
+  bestTimeNote:
+    "October–June is pleasant (April–May is peak season and crowded). June–September is monsoon with mist and rain; December–January nights can be near freezing.",
+  places: build("ooty", [
+    ["botanical-garden", "Government Botanical Garden", "nature", 11.419, 76.711, "nature peaceful photography", 120, 50, "m", "A terraced garden from the 1840s with rare trees, a fossil tree trunk and lawns."],
+    ["ooty-lake", "Ooty Lake boating", "leisure", 11.4078, 76.687, "peaceful photography nature", 75, 250, "a", "A man-made lake with pedal and row boats and a lakeside pathway."],
+    ["doddabetta", "Doddabetta Peak", "viewpoint", 11.4021, 76.7364, "nature photography peaceful", 90, 20, "m", "The highest point in the Nilgiris with long views over tea slopes.", "Mist often covers the top by midday — go early."],
+    ["toy-train", "Nilgiri Mountain Railway (Ooty–Coonoor)", "culture", 11.406, 76.693, "culture history photography", 150, 300, "m", "A UNESCO-listed rack-railway ride through tea and forest valleys.", "Reserve ahead; services and timings change."],
+    ["rose-garden", "Rose Garden", "nature", 11.4093, 76.7033, "nature peaceful photography", 75, 30, "m", "A terraced hillside garden with thousands of rose varieties — best in the blooming season."],
+    ["tea-museum", "Tea Museum & factory visit", "culture", 11.4, 76.72, "culture food nature", 75, 100, "a", "Learn how tea is processed and sample fresh Nilgiri tea."],
+    ["thread-garden", "Thread Garden", "culture", 11.4093, 76.698, "culture photography", 45, 50, "a", "A quirky garden of flowers and sculptures made entirely from thread."],
+    ["st-stephens", "St Stephen's Church", "history", 11.4128, 76.6975, "history culture photography", 30, 0, "m", "A Gothic-style church from 1830 with teak beams from Tipu Sultan's palace."],
+    ["pykara", "Pykara Lake & waterfalls", "nature", 11.458, 76.597, "nature peaceful waterfalls photography", 240, 300, "m", "A scenic drive to a lake and a series of cascades with boating.", "Spread over a long drive; start early.", true],
+    ["emerald-lake", "Emerald Lake & Avalanche", "nature", 11.32, 76.59, "nature peaceful photography adventure", 300, 300, "m", "A remote, quiet lake area with forest and trout streams.", "Roads are narrow and winding.", true],
+    ["coonoor", "Sim's Park & Coonoor tea trail", "nature", 11.343, 76.794, "nature peaceful photography", 180, 150, "a", "A hill-station garden with tea-estate lanes on the way.", undefined, true],
+    ["dolphins-nose", "Dolphin's Nose viewpoint (Coonoor)", "viewpoint", 11.365, 76.835, "nature photography adventure", 120, 50, "m", "A rocky cliff-edge viewpoint with valley and waterfall views.", "Take care near cliff edges.", true],
+    ["mudumalai", "Mudumalai Tiger Reserve safari", "nature", 11.57, 76.53, "nature adventure photography", 300, 1200, "m", "A wildlife drive for elephants, deer and birds, with occasional big-cat luck.", "Safari slots and rules vary; book via forest department.", true],
+    ["chocolate-shop", "Homemade chocolate shopping", "shopping", 11.4105, 76.699, "shopping food", 45, 350, "a", "Ooty is known for small-batch chocolate and eucalyptus oil."],
+    ["tibetan-market", "Tibetan Market & woollens", "shopping", 11.408, 76.698, "shopping culture", 60, 600, "a", "Woollens, shawls and warm clothes in the central market."],
+    ["tea-cafe", "Tea estate café break", "cafe", 11.41, 76.703, "cafes peaceful nature", 60, 250, "a", "A fresh cup of Nilgiri tea with snacks at a viewing café."],
+    ["south-indian-meal", "Nilgiri home-style lunch", "food", 11.4105, 76.697, "food culture", 60, 350, "a", "A South Indian meal with local vegetables and veg or non-veg curries."],
+  ]),
+  stays: [
+    { id: "stay-ooty-1", name: "Lodges near the Charing Cross area", area: "Charing Cross", tier: "budget", latitude: 11.4105, longitude: 76.697, note: "Central, easy to walk to shops, buses and the lake." },
+    { id: "stay-ooty-2", name: "Hotels near Ooty Lake", area: "Ooty Lake", tier: "comfort", latitude: 11.4085, longitude: 76.69, note: "Quiet side of town with lake access." },
+    { id: "stay-ooty-3", name: "Tea-estate cottages in Coonoor", area: "Coonoor", tier: "boutique", latitude: 11.353, longitude: 76.7959, note: "Slower stays among tea slopes; arrange a cab for Ooty days." },
+  ],
+};
+
+/* ───────────────────────────── HAMPI ───────────────────────────── */
+const hampi: DestinationProfile = {
+  slug: "hampi",
+  name: "Hampi",
+  region: "Karnataka",
+  country: "India",
+  latitude: 15.335,
+  longitude: 76.46,
+  aliases: ["hampi", "vijayanagara", "hospet", "anegundi", "hampi karnataka"],
+  priceMultiplier: 0.85,
+  tagline: "Boulder landscapes, ruined temples and sunrise coracle rides",
+  bestTimeNote:
+    "October–February is the best time (cool mornings, comfortable days). March–May is extremely hot; June–September is monsoon with green fields and few tourists.",
+  places: build("hampi", [
+    ["virupaksha", "Virupaksha Temple & Hampi Bazaar", "history", 15.335, 76.46, "history culture spirituality photography", 90, 50, "m", "A living temple at the head of the old bazaar street with a tall gopuram.", "Footwear is not allowed inside; the pavements get hot at midday."],
+    ["vittala", "Vittala Temple & Stone Chariot", "history", 15.3419, 76.4749, "history culture photography", 120, 40, "m", "The most ornate complex in Hampi, famous for the stone chariot and musical pillars.", "Go early — it gets very hot and crowded later."],
+    ["hemakuta", "Hemakuta Hill sunset", "viewpoint", 15.3342, 76.4648, "photography history peaceful", 60, 0, "e", "A cluster of small pre-Vijayanagara temples on a hill with an easy sunset scramble."],
+    ["matanga", "Matanga Hill sunrise climb", "viewpoint", 15.3396, 76.4684, "photography adventure nature", 90, 0, "m", "A short rocky climb for sunrise over boulders and ruins.", "Bring water and a torch, and watch your footing."],
+    ["lotus-mahal", "Lotus Mahal & Zenana Enclosure", "history", 15.3263, 76.476, "history photography culture", 90, 40, "a", "A graceful two-storey pavilion in the royal enclosure with the elephant stables nearby."],
+    ["elephant-stables", "Elephant Stables", "history", 15.3262, 76.4741, "history photography", 45, 0, "a", "Eleven domed chambers once used to house the royal elephants."],
+    ["hazara-rama", "Hazara Rama Temple", "history", 15.332, 76.472, "history culture photography peaceful", 45, 0, "a", "A smaller temple with Ramayana reliefs along the walls."],
+    ["achyutaraya", "Achyutaraya Temple & Courtesans' Street", "history", 15.3351, 76.47, "history culture peaceful photography", 60, 0, "m", "A quieter temple complex reached via a ruined market street."],
+    ["coracle", "Tungabhadra coracle ride", "leisure", 15.33, 76.464, "peaceful photography adventure", 60, 300, "m", "A traditional round boat ride on the river, near the Virupapur crossing.", "Rides depend on river level; agree price first."],
+    ["anegundi", "Anegundi village & Anjanadri Hill", "culture", 15.356, 76.493, "culture spirituality nature adventure photography", 180, 100, "m", "A village across the river with a sunrise hill temple (about 570 steps).", "Start early to avoid heat on the climb.", true],
+    ["pampa-sarovar", "Pampa Sarovar & Sanapur lake", "nature", 15.359, 76.48, "nature peaceful photography", 90, 50, "a", "A tank and quiet lakeside area for an easy evening.", undefined, true],
+    ["museum", "Kamalapura Archaeological Museum", "culture", 15.324, 76.46, "culture history", 60, 30, "a", "Sculptures, a Vijayanagara model and exhibits about the ruined capital.", "Closed on Fridays (check)."],
+    ["virupapur", "Virupapur Gadde — cafés & riverside", "cafe", 15.34, 76.44, "cafes peaceful photography", 90, 400, "e", "Laid-back riverbank cafés with rooftop seating on the other side of the river."],
+    ["rooftop-dinner", "Rooftop thali dinner in Hampi Bazaar", "food", 15.335, 76.4605, "food culture photography", 75, 350, "e", "A simple vegetarian rooftop dinner with temple views. Hampi's old bazaar area is mostly vegetarian."],
+    ["bike-ruins", "Cycle or scooter tour of the ruins", "adventure", 15.33, 76.47, "adventure photography peaceful history", 180, 400, "m", "An easy way to cover the sprawling ruins — rent a cycle or scooter for the day.", "Carry water; summer heat is intense."],
+    ["sunset-boulders", "Sunset on the boulders", "viewpoint", 15.337, 76.465, "photography peaceful", 75, 0, "e", "Find a quiet rock perch for the golden hour over the ruins."],
+  ]),
+  stays: [
+    { id: "stay-hampi-1", name: "Guesthouses in Hampi Bazaar", area: "Hampi Bazaar", tier: "budget", latitude: 15.3347, longitude: 76.4604, note: "Simple rooms among the ruins; traditionally vegetarian-only." },
+    { id: "stay-hampi-2", name: "Hotels in Kamalapura / Hospet", area: "Kamalapura", tier: "comfort", latitude: 15.3245, longitude: 76.4604, note: "Air-conditioned options a short ride from the ruins." },
+    { id: "stay-hampi-3", name: "Riverside and heritage resorts", area: "Virupapur / Anegundi", tier: "boutique", latitude: 15.34, longitude: 76.44, note: "Quiet river or paddy-field settings." },
+  ],
+};
+
+/* ───────────────────────────── GUWAHATI & ASSAM ───────────────────────────── */
+const guwahati: DestinationProfile = {
+  slug: "guwahati",
+  name: "Guwahati",
+  region: "Assam",
+  country: "India",
+  latitude: 26.1445,
+  longitude: 91.7362,
+  aliases: ["guwahati", "assam", "kamakhya", "kaziranga", "pobitora", "sualkuchi", "north east", "northeast", "gauhati"],
+  priceMultiplier: 0.9,
+  tagline: "Brahmaputra evenings, Kamakhya and the gateway to the north-east",
+  bestTimeNote:
+    "October–April is dry and pleasant. May–September is hot and humid with heavy monsoon rain and floods; Kaziranga closes to visitors in the monsoon (roughly May–October).",
+  places: build("guwahati", [
+    ["kamakhya", "Kamakhya Temple", "culture", 26.1664, 91.705, "culture spirituality history", 120, 0, "m", "A major Shakti temple on Nilachal Hill with queues for darshan.", "Go early; queues can be long and special tickets exist. Phones and cameras are restricted inside."],
+    ["brahmaputra-cruise", "Brahmaputra sunset cruise", "leisure", 26.186, 91.753, "photography peaceful culture nature", 90, 700, "e", "A river cruise with city views, dolphins (occasionally) and warm light.", "Cruises depend on water level and schedule."],
+    ["umananda", "Umananda Temple (Peacock Island)", "culture", 26.195, 91.751, "culture spirituality peaceful photography", 90, 30, "m", "A small Shiva temple on a river island reached by a short ferry."],
+    ["state-museum", "Assam State Museum", "culture", 26.179, 91.755, "culture history", 90, 20, "a", "Archaeology, tribal culture and Assamese art in a leafy compound.", "Closed on Mondays (check)."],
+    ["kalakshetra", "Srimanta Sankardev Kalakshetra", "culture", 26.15, 91.771, "culture history shopping peaceful", 120, 50, "a", "A cultural complex with a museum, handicrafts and performance halls."],
+    ["navagraha", "Navagraha Temple", "culture", 26.155, 91.779, "culture spirituality peaceful", 45, 0, "m", "A hilltop temple dedicated to the nine planets."],
+    ["basistha", "Basistha Ashram & waterfall", "nature", 26.107, 91.801, "nature spirituality peaceful waterfalls", 90, 0, "m", "An old ashram with a small stream and waterfalls on the city's edge."],
+    ["deepor-beel", "Deepor Beel wetland birding", "nature", 26.128, 91.658, "nature peaceful photography", 120, 50, "m", "A large wetland known for migratory birds in winter (October–March).", "Best at dawn; binoculars help."],
+    ["fancy-bazaar", "Fancy Bazaar — Assam silk & tea", "shopping", 26.184, 91.737, "shopping culture food", 90, 800, "a", "Muga and Eri silk, bamboo crafts and Assam tea in a busy market."],
+    ["sualkuchi", "Sualkuchi silk weaving village", "culture", 26.172, 91.57, "culture shopping photography", 180, 300, "a", "A weavers' village famous for golden Muga silk.", "About 35 km away; pre-plan a visit to a workshop.", true],
+    ["pobitora", "Pobitora Wildlife Sanctuary", "nature", 26.245, 92.04, "nature adventure photography", 300, 1500, "m", "A sanctuary with a dense concentration of one-horned rhinos.", "Open roughly in winter; book jeep safaris through official channels.", true],
+    ["kaziranga", "Kaziranga National Park (overnight trip)", "nature", 26.5775, 93.1711, "nature adventure photography peaceful", 600, 3000, "m", "A UNESCO site famous for one-horned rhinos, elephants and birds — plan an overnight stay rather than a day trip.", "About 4–5 hours each way; safaris are seasonal (typically November–April).", true],
+    ["assamese-thali", "Assamese thali — masor tenga & khar", "food", 26.18, 91.74, "food culture", 75, 450, "a", "A traditional meal with sour fish curry, alkaline khar and local greens; vegetarian plates exist too.", "Ask for a traditional thali with pitha for dessert."],
+    ["tea-tasting", "Assam tea tasting", "cafe", 26.182, 91.742, "cafes food culture", 60, 300, "a", "A cup of strong Assam tea with snacks at a tea shop."],
+    ["dighalipukhuri", "Dighalipukhuri tank walk", "leisure", 26.186, 91.74, "peaceful photography", 60, 0, "e", "A calm city tank for an easy evening walk."],
+    ["pitha-breakfast", "Pitha & jolpan breakfast", "food", 26.176, 91.745, "food culture", 45, 200, "m", "Rice cakes and Assamese snacks with tea — a classic start to the day."],
+  ]),
+  stays: [
+    { id: "stay-guwahati-1", name: "Budget hotels around Paltan Bazaar", area: "Paltan Bazaar", tier: "budget", latitude: 26.1807, longitude: 91.7488, note: "Near the railway station; noisy but convenient." },
+    { id: "stay-guwahati-2", name: "Hotels in Ganeshguri / Dispur", area: "Ganeshguri", tier: "comfort", latitude: 26.1397, longitude: 91.7869, note: "Cleaner, quieter business-district base." },
+    { id: "stay-guwahati-3", name: "Boutique stays near the Brahmaputra", area: "Uzanbazar", tier: "boutique", latitude: 26.1855, longitude: 91.7508, note: "River-view options near the cruise point." },
+  ],
+};
+
+export const MORE_DESTINATIONS: DestinationProfile[] = [shimla, udaipur, kashmir, varanasi, rishikesh, darjeeling, ooty, hampi, guwahati];

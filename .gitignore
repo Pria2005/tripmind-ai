@@ -1,0 +1,27 @@
+# dependencies
+node_modules
+.pnp
+.pnp.js
+
+# next.js
+.next/
+out/
+next-env.d.ts
+
+# build
+build
+dist
+*.tsbuildinfo
+
+# secrets — never commit
+.env
+.env.local
+.env.*.local
+
+# local guest-mode trip store
+data/*.json
+
+# misc
+.DS_Store
+npm-debug.log*
+.vercel
